@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "rbz_path": "dist/mt_render_sync.rbz",
-  "sha256": "1e99d9923b7de707a3eb254e40003f411c40537300ad6040536e443fc8c88ace",
-  "notes": "Thêm nút Cập nhật và Khôi phục bản trước; sửa lỗi Lưu thành, đổi thư mục lưu ảnh, mất logo khi đổi thư mục."
+  "sha256": "aa03482c246d09fb483a019fdc90b80a8c75b12554feacd2c68b40dad0d79f3e",
+  "notes": "Nhắc khởi động lại SketchUp khi vừa cài đè bản mới mà chưa khởi động lại."
 }
