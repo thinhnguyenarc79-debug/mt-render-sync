@@ -1,0 +1,6 @@
+{
+  "version": "1.4.0",
+  "rbz_path": "dist/mt_render_sync.rbz",
+  "sha256": "1e99d9923b7de707a3eb254e40003f411c40537300ad6040536e443fc8c88ace",
+  "notes": "Thêm nút Cập nhật và Khôi phục bản trước; sửa lỗi Lưu thành, đổi thư mục lưu ảnh, mất logo khi đổi thư mục."
+}
