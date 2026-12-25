@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "rbz_path": "dist/mt_render_sync.rbz",
-  "sha256": "aa03482c246d09fb483a019fdc90b80a8c75b12554feacd2c68b40dad0d79f3e",
-  "notes": "Nhắc khởi động lại SketchUp khi vừa cài đè bản mới mà chưa khởi động lại."
+  "sha256": "36c2c37ebf63c9195efdcf05c2581553e971836c59eca5eadaeaa3a58bc69630",
+  "notes": "Kiểu Corona và Ảnh chụp thực tế riêng cho ngoại thất, sân vườn. Thêm phong cách, bối cảnh, tông màu, nắng trưa, tán cây góc ảnh, cây tiền cảnh."
 }
